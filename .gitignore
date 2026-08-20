@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+Examples/VIMarkdownEditorDemo/*.xcodeproj/
+Examples/VIMarkdownEditorDemo/*.xcworkspace/
+xcuserdata/
+*.xcuserstate
